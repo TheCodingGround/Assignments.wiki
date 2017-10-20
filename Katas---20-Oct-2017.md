@@ -17,7 +17,9 @@ function Person(name){
 }
 
 Person.prototype.greet = function(otherName){
+
   return "Hi " + otherName + ", my name is " + name;
+
 }
 
 ### 3. Write a function named numbers that returns true if all the parameters it is passed are of the Number type. Otherwise, the function should return false. The function should accept any number of parameters.
